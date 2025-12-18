@@ -36,13 +36,15 @@ export default function Scene({ state, onGameOver, onWin, onUpdateStats }: Scene
                          <OrbitControls makeDefault />
 
                          {/* Lighting Setup */}
-                         <ambientLight intensity={3.5} />
+                         <ambientLight intensity={0.5} />
                          <directionalLight
                               position={[5, 10, 5]}
-                              intensity={4}
+                              intensity={2}
                               castShadow
+                              shadow-mapSize-width={1024}
+                              shadow-mapSize-height={1024}
                          />
-                         <pointLight position={[0, 5, 0]} intensity={3} color="#a020f0" />
+                         <pointLight position={[0, 5, 0]} intensity={1.5} color="#a020f0" />
 
                          <GameContent
                               state={state}

@@ -6,8 +6,15 @@ export function Room() {
      const roomAsset = ASSETS_TO_LOAD.models.find(m => m.id === 'room');
      const { scene } = useGLTF(roomAsset?.file || '');
 
+     scene.traverse((child: any) => {
+          if (child.isMesh) {
+               child.castShadow = true;
+               child.receiveShadow = true;
+          }
+     });
+
      return (
-          <group position={[0.06, -0.52, -1.1]} scale={0.3}>
+          <group position={[0.08, -0.7, -1.6]} scale={0.35}>
                <primitive object={scene} />
           </group>
      );
