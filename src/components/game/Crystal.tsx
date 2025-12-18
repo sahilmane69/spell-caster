@@ -6,7 +6,7 @@ export function Crystal() {
      const { scene } = useGLTF(asset?.file || '');
 
      return (
-          <group position={[0, 0, 0]} scale={0.05}>
+          <group position={[0, 1, 0]} scale={0.2}>
                <primitive object={scene} />
           </group>
      );

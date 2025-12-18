@@ -75,11 +75,6 @@ export default function Home() {
         onUpdateStats={handleUpdateStats}
       />
 
-      {/* Debug Overlay */}
-      <div className="fixed top-0 left-0 text-white z-50 p-2 bg-black/50 pointer-events-none">
-        DEBUG: {state.value.toString()} | Progress: {progress}
-      </div>
-
       <TopBar
         state={state.value as string}
         send={send}
